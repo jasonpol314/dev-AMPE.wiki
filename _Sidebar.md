@@ -1,2 +1,2 @@
 * [Home page text](Home)
-*[Getting started](Getting started)
+* [Getting started](Getting started)
